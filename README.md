@@ -10,3 +10,8 @@ Files:
 
 - `nurburgring_nordschleife.glb` — original CursorRacing scan; credited in the source repository.
 - `shanghai_blckbox_2021.glb` — third-party track conversion; see the source repository's `CREDITS.md`.
+
+Car models:
+
+- `redbull22.glb`, `redbull22-LOD1.glb`, `redbull22-LOD1-textured-optimized.glb` are RB22 player and opponent detail levels; see `CREDITS.md` in the source repository.
+- `amg-gt3-evo.glb` is the Mercedes-AMG GT3 Red Bull Racing model by VTX, CC BY-NC-SA 4.0; see `CREDITS.md` in the source repository.
