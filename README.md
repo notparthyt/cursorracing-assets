@@ -1,6 +1,6 @@
 # CursorRacing track assets
 
-Public, static delivery for two large track models used by the CursorRacing browser game. Source copies and model credits
+Public, static delivery for large track models used by the CursorRacing browser game. Source copies and model credits
 remain in [`notparthyt/cursorracing`](https://github.com/notparthyt/cursorracing).
 
 GitHub Pages serves the files from the same `notparthyt.github.io` origin as the game, avoiding cross-origin model
@@ -9,6 +9,8 @@ requests. The site build checks out the GLBs through Git LFS and deploys only th
 Files:
 
 - `nurburgring_nordschleife.glb` — original CursorRacing scan; credited in the source repository.
+- `cota.glb` — Circuit of the Americas 2012 layout by Dave Love (Tyler_Dave), CC BY 4.0; source and attribution are in the CursorRacing repository.
+- `nurburgring_gp_2016.glb` — Nürburgring GP 2016 layout by Dave Love (Tyler_Dave), CC BY 4.0; source and attribution are in the CursorRacing repository.
 - `shanghai_blckbox_2021.glb` — third-party track conversion; see the source repository's `CREDITS.md`.
 
 Car models:
